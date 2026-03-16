@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-// ─── App Color Palette ────────────────────────────────────────────────────────
 class AppColors {
   AppColors._();
 
@@ -35,7 +34,6 @@ class AppColors {
   static const Color navUnselected = Color(0xff9e9eb8);
 }
 
-// ─── App Theme ────────────────────────────────────────────────────────────────
 class AppTheme {
   AppTheme._();
 

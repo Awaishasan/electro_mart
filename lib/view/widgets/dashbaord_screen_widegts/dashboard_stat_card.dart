@@ -3,8 +3,7 @@ import 'package:flutter/material.dart';
 import '../../../core/utils/app_theme.dart';
 
 
-/// A stat card displayed at the top of the dashboard.
-/// Shows a label, optional icon/badge, currency label, and value.
+
 class DashboardStatCard extends StatelessWidget {
   const DashboardStatCard({
     super.key,

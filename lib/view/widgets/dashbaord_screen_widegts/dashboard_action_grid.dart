@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
 import 'dashboard_action_tile.dart';
 
-/// Grid of quick-action tiles: New Order, Products, Customers,
-/// Installments, and Reports.
 class DashboardActionGrid extends StatelessWidget {
   const DashboardActionGrid({super.key});
 
@@ -25,7 +23,6 @@ class DashboardActionGrid extends StatelessWidget {
   Widget build(BuildContext context) {
     return Column(
       children: [
-        // Row 1 — New Order | Products
         _row([
           DashboardActionTile(
             icon: Icons.shopping_cart_rounded,
@@ -39,7 +36,6 @@ class DashboardActionGrid extends StatelessWidget {
           ),
         ]),
         const SizedBox(height: 12),
-        // Row 2 — Customers (single tile, half width)
         _row([
           DashboardActionTile(
             icon: Icons.people_alt_rounded,

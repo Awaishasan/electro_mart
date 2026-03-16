@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../../../core/utils/app_theme.dart';
 
-/// Top header row: app name, location, and avatar.
 class DashboardHeader extends StatelessWidget {
   const DashboardHeader({
     super.key,

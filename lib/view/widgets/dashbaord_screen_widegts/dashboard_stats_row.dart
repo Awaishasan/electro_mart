@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import '../../../core/utils/app_theme.dart';
 import 'dashboard_stat_card.dart';
 
-/// Horizontal row showing Total Sales and Today's Orders stat cards.
 class DashboardStatsRow extends StatelessWidget {
   const DashboardStatsRow({
     super.key,

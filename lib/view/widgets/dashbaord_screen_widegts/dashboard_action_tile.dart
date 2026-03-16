@@ -2,8 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../../core/utils/app_theme.dart';
 
-/// A tappable grid tile for the quick-action section of the dashboard.
-/// White background, icon on top, label at bottom.
+
 class DashboardActionTile extends StatelessWidget {
   const DashboardActionTile({
     super.key,
@@ -19,7 +18,6 @@ class DashboardActionTile extends StatelessWidget {
   final VoidCallback? onTap;
   final Color iconColor;
 
-  /// Optional small text shown below the label (e.g. hex code in design)
   final String? sublabel;
 
   @override
