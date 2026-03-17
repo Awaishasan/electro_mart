@@ -1,5 +1,6 @@
 import 'package:electro_mark/core/utils/app_theme.dart';
 import 'package:electro_mark/view/screens/dashboard_screen.dart';
+import 'package:electro_mark/view/widgets/dashbaord_screen_widegts/app_bottom_nav_bar.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -19,7 +20,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: AppTheme.darkTheme,
-      home: const DashboardScreen(),
+      home: const AppBottomNavBar(),
     );
   }
 }

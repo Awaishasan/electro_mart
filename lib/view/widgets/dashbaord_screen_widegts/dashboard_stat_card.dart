@@ -5,14 +5,6 @@ import '../../../core/utils/app_theme.dart';
 
 
 class DashboardStatCard extends StatelessWidget {
-  const DashboardStatCard({
-    super.key,
-    required this.title,
-    required this.value,
-    this.subtitle,
-    this.badge,
-    this.flex = 1,
-  });
 
   final String title;
   final String value;
@@ -25,6 +17,16 @@ class DashboardStatCard extends StatelessWidget {
 
   /// Flex factor for use inside a Row
   final int flex;
+  const DashboardStatCard({
+    super.key,
+    required this.title,
+    required this.value,
+    this.subtitle,
+    this.badge,
+    this.flex = 1,
+  });
+
+
 
   @override
   Widget build(BuildContext context) {

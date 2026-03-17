@@ -1,14 +1,10 @@
 import 'package:flutter/material.dart';
 
-class AppBottomNavBar extends StatelessWidget {
-  const AppBottomNavBar({
-    super.key,
-    required this.currentIndex,
-    required this.onTap,
-  });
+import '../../screens/dashboard_screen.dart';
 
-  final int currentIndex;
-  final ValueChanged<int> onTap;
+class AppBottomNavBar extends StatefulWidget {
+
+  const AppBottomNavBar({super.key, });
 
   static const List<_NavItem> _items = [
     _NavItem(icon: Icons.home_rounded, label: 'Home'),
@@ -17,19 +13,43 @@ class AppBottomNavBar extends StatelessWidget {
     _NavItem(icon: Icons.people_alt_rounded, label: 'Customers'),
   ];
 
+  static const List _Build_screens =[
+    DashboardScreen(),
+    Center(child: Text("Product Screen")),
+    Center(child: Text("order Screen")),
+    Center(child: Text("customer Screen")),
+
+
+
+  ];
+
+  @override
+  State<AppBottomNavBar> createState() => _AppBottomNavBarState();
+}
+
+class _AppBottomNavBarState extends State<AppBottomNavBar> {
+   int currentIndex =0;
+
+   void onItemTapped(value){
+     setState(() {
+       currentIndex = value;
+     });
+
+
+   }
+
   @override
   Widget build(BuildContext context) {
-    return BottomNavigationBar(
-      currentIndex: currentIndex,
-      onTap: onTap,
-      items: _items
-          .map(
-            (item) => BottomNavigationBarItem(
-              icon: Icon(item.icon),
-              label: item.label,
-            ),
-          )
-          .toList(),
+    return Scaffold(
+      body: AppBottomNavBar._Build_screens[currentIndex] ,
+     bottomNavigationBar:  BottomNavigationBar(
+        currentIndex: currentIndex,
+        onTap: onItemTapped,
+        items: AppBottomNavBar._items.map((item) => BottomNavigationBarItem(
+                icon: Icon(item.icon),
+                label: item.label,
+              ),).toList(),
+      ),
     );
   }
 }

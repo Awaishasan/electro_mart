@@ -1,9 +1,18 @@
+import 'package:electro_mark/core/utils/space_extension.dart';
 import 'package:flutter/material.dart';
 
 import '../../../core/utils/app_theme.dart';
 
 
 class DashboardActionTile extends StatelessWidget {
+
+  final IconData icon;
+  final String label;
+  final VoidCallback? onTap;
+  final Color iconColor;
+  final String? sublabel;
+
+
   const DashboardActionTile({
     super.key,
     required this.icon,
@@ -13,12 +22,7 @@ class DashboardActionTile extends StatelessWidget {
     this.sublabel,
   });
 
-  final IconData icon;
-  final String label;
-  final VoidCallback? onTap;
-  final Color iconColor;
 
-  final String? sublabel;
 
   @override
   Widget build(BuildContext context) {
@@ -36,20 +40,16 @@ class DashboardActionTile extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Icon(icon, color: iconColor, size: 28),
-              const SizedBox(height: 12),
-              Text(
-                label,
-                style: const TextStyle(
+              12.vertical,
+              Text(label, style: const TextStyle(
                   fontSize: 14,
                   fontWeight: FontWeight.w600,
                   color: AppColors.textDark,
                 ),
               ),
               if (sublabel != null) ...[
-                const SizedBox(height: 2),
-                Text(
-                  sublabel!,
-                  style: const TextStyle(
+              2.vertical,
+                Text(sublabel!, style: const TextStyle(
                     fontSize: 11,
                     color: AppColors.textMuted,
                   ),

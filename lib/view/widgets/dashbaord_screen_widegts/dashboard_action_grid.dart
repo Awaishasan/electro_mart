@@ -42,17 +42,17 @@ class DashboardActionGrid extends StatelessWidget {
             label: 'Customers',
             onTap: () {},
           ),
-          const Expanded(child: SizedBox()),
+          DashboardActionTile(
+            icon: Icons.calendar_month_rounded,
+            label: 'Installments',
+           // sublabel: '#00BFFF',
+            onTap: () {},
+          ),
+          // const Expanded(child: SizedBox()),
         ]),
         const SizedBox(height: 12),
         // Row 3 — Installments | Reports
         _row([
-          DashboardActionTile(
-            icon: Icons.calendar_month_rounded,
-            label: 'Installments',
-            sublabel: '#00BFFF',
-            onTap: () {},
-          ),
           DashboardActionTile(
             icon: Icons.trending_up_rounded,
             label: 'Reports',
